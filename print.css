@@ -1,0 +1,168 @@
+/* Styles d'impression */
+@media print {
+    /* Masquer les éléments non nécessaires */
+    .sidebar,
+    .content-header,
+    .menu-toggle,
+    .btn,
+    .filters,
+    .pagination,
+    .actions,
+    .modal,
+    .notification {
+        display: none !important;
+    }
+
+    /* Layout d'impression */
+    .main-content {
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+
+    .page-content {
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    /* Styles pour les bulletins */
+    .bulletin-print {
+        width: 100%;
+        background: white;
+        color: black;
+        font-family: 'Times New Roman', serif;
+    }
+
+    .bulletin-header {
+        text-align: center;
+        margin-bottom: 20px;
+        border-bottom: 2px solid #000;
+        padding-bottom: 10px;
+    }
+
+    .bulletin-header h1 {
+        font-size: 24px;
+        margin: 0;
+        color: #000;
+    }
+
+    .bulletin-header h2 {
+        font-size: 18px;
+        margin: 5px 0;
+        color: #000;
+    }
+
+    .bulletin-info {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 20px;
+        font-size: 14px;
+    }
+
+    .bulletin-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+        font-size: 12px;
+    }
+
+    .bulletin-table th,
+    .bulletin-table td {
+        border: 1px solid #000;
+        padding: 8px;
+        text-align: center;
+    }
+
+    .bulletin-table th {
+        background: #f0f0f0 !important;
+        color: #000 !important;
+        font-weight: bold;
+    }
+
+    .bulletin-signatures {
+        display: flex;
+        justify-content: space-around;
+        margin-top: 40px;
+    }
+
+    .signature-area {
+        text-align: center;
+        border-top: 1px solid #000;
+        padding-top: 50px;
+        width: 200px;
+    }
+
+    /* Styles pour les reçus */
+    .receipt-print {
+        width: 80mm;
+        margin: 0 auto;
+        font-family: 'Courier New', monospace;
+        font-size: 12px;
+    }
+
+    .receipt-header {
+        text-align: center;
+        margin-bottom: 10px;
+        border-bottom: 1px dashed #000;
+        padding-bottom: 10px;
+    }
+
+    .receipt-details {
+        margin: 10px 0;
+    }
+
+    .receipt-details .row {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 5px;
+    }
+
+    .receipt-total {
+        border-top: 2px solid #000;
+        padding-top: 10px;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    .receipt-footer {
+        text-align: center;
+        margin-top: 20px;
+        font-size: 10px;
+        border-top: 1px dashed #000;
+        padding-top: 10px;
+    }
+
+    /* Assurer que les couleurs s'impriment correctement */
+    * {
+        -webkit-print-color-adjust: exact !important;
+        color-adjust: exact !important;
+    }
+
+    /* Éviter les coupures de page dans les tableaux importants */
+    .bulletin-table,
+    .receipt-print {
+        page-break-inside: avoid;
+    }
+
+    /* Marges d'impression */
+    @page {
+        margin: 1cm;
+        size: A4 landscape; /* Pour les bulletins */
+    }
+
+    @page receipt {
+        margin: 0.5cm;
+        size: 80mm auto; /* Pour les reçus */
+    }
+
+    .receipt-print {
+        page: receipt;
+    }
+}
+
+/* Styles spécifiques pour le mode aperçu avant impression */
+@media screen and (max-width: 768px) {
+    .print-preview {
+        transform: scale(0.8);
+        transform-origin: top left;
+    }
+}

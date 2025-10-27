@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion Scolaire - ELHAJ ABOUBACAR SOW</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="print.css" media="print">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <img src="assets/logo.png" alt="Logo ELHAJ ABOUBACAR SOW" class="logo">
+                <h1>École ELHAJ ABOUBACAR SOW</h1>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="#dashboard" class="nav-link active" data-page="dashboard">Tableau de bord</a></li>
+                    <li><a href="#students" class="nav-link" data-page="students">Élèves</a></li>
+                    <li><a href="#teachers" class="nav-link" data-page="teachers">Enseignants</a></li>
+                    <li><a href="#classes" class="nav-link" data-page="classes">Classes & Matières</a></li>
+                    <li><a href="#finance" class="nav-link" data-page="finance">Finances</a></li>
+                    <li><a href="#settings" class="nav-link" data-page="settings">Paramètres</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <button id="logout-btn" class="btn-logout">Déconnexion</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content" id="main-content">
+            <header class="content-header">
+                <button class="menu-toggle" id="menu-toggle">☰</button>
+                <h2 id="page-title">Tableau de bord</h2>
+                <div class="user-info">
+                    <span id="username">Admin</span>
+                    <div class="avatar"></div>
+                </div>
+            </header>
+
+            <!-- Page Content -->
+            <div class="page-content" id="page-content">
+                <!-- Les différentes pages seront chargées ici dynamiquement -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    
+    <script src="db.js"></script>
+    <script src="auth.js"></script>
+    <script src="seed.js"></script>
+    <script src="students.js"></script>
+    <script src="teachers.js"></script>
+    <script src="classes.js"></script>
+    <script src="timetable.js"></script>
+    <script src="finance.js"></script>
+    <script src="attendance.js"></script>
+    <script src="reports.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
